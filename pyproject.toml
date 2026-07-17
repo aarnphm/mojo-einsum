@@ -23,7 +23,7 @@ moeinsum-bench = "moeinsum._cli.bench:main"
 moeinsum-lowering = "moeinsum._cli.lowering:main"
 
 [project.optional-dependencies]
-interop = ["torch>=2.4", "jax>=0.4.30", "mlx>=0.20", "opt_einsum>=3.3"]
+interop = ["torch>=2.13.0", "jax>=0.4.30", "mlx>=0.20", "opt_einsum>=3.3"]
 
 [dependency-groups]
 dev = [
